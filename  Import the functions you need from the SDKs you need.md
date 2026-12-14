@@ -16,7 +16,7 @@ const firebaseConfig = {
   measurementId: "G-SC7T30XLCR"  
 };  
   
-**div id="app"><h1>Reseller Portal</h1></div>।**  
+**<div id="app"><h1>Reseller Portal</h1></div>।**  
   
 // Initialize Firebase  
 const app = initializeApp(firebaseConfig);  
